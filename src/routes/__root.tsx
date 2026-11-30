@@ -107,6 +107,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Philipp Dachtler from Schifferstadt. IT specialist in system integration who builds apps, websites and software.",
       },
       { name: "author", content: "Philipp Dachtler" },
+      {
+        name: "google-site-verification",
+        content: "8V37VR8uAPLXssMa3WYNDPcYqXvY2WYq8nKL6rWRukk",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
